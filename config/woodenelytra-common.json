@@ -1,0 +1,9 @@
+{
+  "highIntensityHeight": 230,
+  "mediumIntensityHeight": 150,
+  "lowIntensityHeight": 80,
+  "baseDurability": 80,
+  "burnAtHighIntensity": true,
+  "ignoreDimension": "minecraft:the_wasteland,terracraft:the_cube",
+  "burnDimension": "minecraft:the_fireland,terracraft:the_sun"
+}

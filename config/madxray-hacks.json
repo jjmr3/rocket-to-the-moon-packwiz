@@ -1,0 +1,439 @@
+{
+  "criticals": {
+    "enabled": true,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "mode": "PACKET"
+  },
+  "multiaura": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "range": 4.0,
+    "attackHostile": true,
+    "attackPassive": false,
+    "useFilter": true,
+    "whitelist": [],
+    "blacklist": []
+  },
+  "autototem": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "useMETerminal": false,
+    "terminalHotkey": ""
+  },
+  "protect": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "protectedName": "",
+    "protectRadius": 5.0
+  },
+  "autocrystal": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "placeRange": 5.0,
+    "targetRange": 12.0,
+    "placeDelay": 2,
+    "breakDelay": 1,
+    "attackHostile": true,
+    "attackPlayers": true,
+    "placeOnBedrock": true,
+    "swapBack": true,
+    "requireTarget": false,
+    "debugLog": true
+  },
+  "autoanchor": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "placeRange": 5.0,
+    "targetRange": 12.0,
+    "minSelfDistance": 0.0,
+    "actionDelay": 4,
+    "attackHostile": true,
+    "attackPlayers": true,
+    "swapBack": true,
+    "netherSafe": true,
+    "requireTarget": false,
+    "placeInFront": true,
+    "debugLog": true
+  },
+  "airjump": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "autosprint": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "autoswim": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "autowalk": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "boatfly": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "alignToView": true
+  },
+  "entityfly": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "alignToView": true
+  },
+  "flight": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "horizontalSpeed": 1.0,
+    "verticalSpeed": 1.0
+  },
+  "speed": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "speed": 1.0
+  },
+  "walkonwater": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "walkOnLava": true
+  },
+  "clutch": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "useWaterBucket": true,
+    "useCobweb": true,
+    "useLadder": true,
+    "useHayBale": true,
+    "useBed": true,
+    "autoPickupWater": true,
+    "fallDistanceThreshold": 3.0
+  },
+  "nofall": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "scaffoldwalk": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "mode": "BELOW"
+  },
+  "step": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "stepHeight": 1
+  },
+  "reach": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "blockReach": 6.0,
+    "entityReach": 6.0
+  },
+  "antientitypush": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "antiwaterpush": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "elytraassist": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "boostStrength": 0.05,
+    "cruiseSpeed": 0.03,
+    "enableBoost": true,
+    "enableCruise": true,
+    "enableNoFall": true
+  },
+  "follow": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "targetName": "",
+    "followDistance": 3.0
+  },
+  "noclip": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "blocksPerMove": 0.5,
+    "speedMultiplier": 1.0
+  },
+  "noweb": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "safewalk": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "sneak": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "snowshoe": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "spider": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "climbSpeed": 1.0,
+    "stickToWall": true
+  },
+  "fullbright": {
+    "enabled": true,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "nofog": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "removeWardenDarkness": true
+  },
+  "nametags": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "viewDistance": 50
+  },
+  "mobesp": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "showHostile": true,
+    "showPassive": true,
+    "showPlayers": false,
+    "renderDistance": 64,
+    "useEntityFilter": false,
+    "entityTypes": [],
+    "hostileColor": 16711680,
+    "passiveColor": 65280,
+    "playerColor": 16776960,
+    "entityColors": {}
+  },
+  "chestesp": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "containerTypes": [
+      "minecraft:trapped_chest",
+      "minecraft:ender_chest",
+      "minecraft:shulker_box",
+      "lootr:lootr_shulker",
+      "minecraft:chest",
+      "minecraft:barrel",
+      "lootr:lootr_chest",
+      "lootr:lootr_barrel"
+    ],
+    "renderDistance": 64,
+    "defaultColor": 16776960,
+    "hideLootedLootr": true,
+    "containerColors": {},
+    "hiddenPositions": []
+  },
+  "antiblind": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "noshield": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "blockingOffset": 0.5
+  },
+  "barrieresp": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "renderDistance": 50
+  },
+  "portalesp": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "renderDistance": 100
+  },
+  "freecam": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "speed": 1.0,
+    "teleportOnDisable": false
+  },
+  "remoteview": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "invisible": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "heldItems": true,
+    "armor": true,
+    "playerModel": false
+  },
+  "airplace": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "autobuild": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "structure": "HUT"
+  },
+  "autofarm": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "range": 4,
+    "cropFilter": [
+      "minecraft:carrots",
+      "minecraft:nether_wart",
+      "minecraft:potatoes",
+      "minecraft:beetroots",
+      "minecraft:wheat"
+    ]
+  },
+  "blockreach": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "blockReach": 6.0
+  },
+  "bonemealaura": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "range": 4,
+    "useNaturesBlessing": true
+  },
+  "fastbreak": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "exclusionList": [
+      "minecraft:ender_chest",
+      "minecraft:chest",
+      "minecraft:spawner"
+    ]
+  },
+  "fastplace": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "holdToPlace": true,
+    "fastDrop": true,
+    "placeDelay": 0,
+    "dropDelay": 0
+  },
+  "lavafill": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "blocksPerTick": 1,
+    "tickDelay": 2
+  },
+  "firefighter": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "blocksPerTick": 3,
+    "tickDelay": 1,
+    "range": 5
+  },
+  "speednuker": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "range": 4,
+    "useBlacklist": false,
+    "whitelist": [
+      "minecraft:ender_chest",
+      "minecraft:bedrock",
+      "minecraft:chest",
+      "minecraft:spawner"
+    ],
+    "blacklist": []
+  },
+  "throw": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "dumpBackpack": false,
+    "throwDelay": 1
+  },
+  "tunneller": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "size": "SIZE_2x2"
+  },
+  "autodrop": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "dropList": [
+      "minecraft:gravel",
+      "minecraft:rotten_flesh",
+      "minecraft:dirt",
+      "minecraft:cobblestone"
+    ],
+    "dropDelay": 2
+  },
+  "autotool": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "usePickaxe": true,
+    "useAxe": true,
+    "useShovel": true,
+    "useHoe": true,
+    "useSword": true,
+    "useShears": true
+  },
+  "panic": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0
+  },
+  "autofish": {
+    "enabled": false,
+    "keybindKey": -1,
+    "keybindModifier": 0,
+    "openWaterESP": true
+  }
+}

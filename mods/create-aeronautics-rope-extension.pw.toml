@@ -1,0 +1,13 @@
+name = "Create Aeronautics: Rope Extension"
+filename = "ropeslack-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "66c4e5934f0adb1ffb5d79b8a0acc01db41e8141"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8412470
+project-id = 1606149

@@ -1,0 +1,13 @@
+name = "Curtain"
+filename = "curtain-mc1.21-1.3.2+build.314.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aeb2304cee39bf48cfa1f3f3990e47415b613535"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5761883
+project-id = 845348

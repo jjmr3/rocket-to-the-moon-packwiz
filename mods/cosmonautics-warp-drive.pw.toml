@@ -1,0 +1,13 @@
+name = "Cosmonautics: Warp Drive"
+filename = "cosmowarp-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "30e5660250f1315bacd48781c05faffedc296c3d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8850481
+project-id = 1644245

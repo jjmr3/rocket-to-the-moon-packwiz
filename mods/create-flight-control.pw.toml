@@ -1,0 +1,13 @@
+name = "Create: Flight Control"
+filename = "create_flight_control-neoforge-0.8.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cbb58287fe7f9443ced6309dc0f4f4d42a3b14da"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9711085
+project-id = 1605193

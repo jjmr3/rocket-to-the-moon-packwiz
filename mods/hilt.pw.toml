@@ -1,0 +1,13 @@
+name = "Hilt"
+filename = "Hilt-1.21.1-1.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d85800239aa3c6d42789d1d915274b0c9ebe8e47"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8731944
+project-id = 1653251

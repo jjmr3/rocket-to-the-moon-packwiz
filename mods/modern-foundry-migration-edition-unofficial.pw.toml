@@ -1,0 +1,13 @@
+name = "Modern Foundry: Migration Edition (Unofficial)"
+filename = "TConstruct-Migration-1.21.1-4.1.7-migration.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "06dc7d715d9e3d447ec34c902d87e5fc13d8d4f0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9060310
+project-id = 1726679

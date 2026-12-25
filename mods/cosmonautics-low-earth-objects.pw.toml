@@ -1,0 +1,13 @@
+name = "Cosmonautics Low Earth Objects"
+filename = "cosmonautics-asteroid-config-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "25384eed866c01fbcd00c9a95491c4406a13b260"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9354426
+project-id = 1770940

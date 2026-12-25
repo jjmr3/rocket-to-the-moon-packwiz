@@ -1,0 +1,7 @@
+{
+  "proceduralPercent": 70.0,
+  "templates": [
+    { "file": "iron-rich.nbt", "percent": 20.0 },
+    { "file": "ice.nbt", "percent": 10.0 }
+  ]
+}

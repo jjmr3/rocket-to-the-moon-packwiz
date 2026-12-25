@@ -1,0 +1,119 @@
+{
+  "plunger": {
+    "name": "plunger",
+    "speed": 1.0050848,
+    "mirrorLeftArm": true,
+    "enabled": true,
+    "rightArm": {
+      "pitch": -0.8253331,
+      "yaw": -0.19524002,
+      "roll": -0.47035098,
+      "ampPitch": 0.38644072,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "leftArm": {
+      "pitch": -0.8253331,
+      "yaw": 0.19524002,
+      "roll": 0.47035098,
+      "ampPitch": 0.38644072,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "head": {
+      "pitch": 0.15,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "ampPitch": 0.02,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "body": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "ampPitch": 0.0,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "keyframes": []
+  },
+  "sitting": {
+    "name": "sitting",
+    "speed": 0.5,
+    "mirrorLeftArm": true,
+    "enabled": true,
+    "rightArm": {
+      "pitch": -0.64784193,
+      "yaw": -0.3993547,
+      "roll": -0.070996284,
+      "ampPitch": 0.02,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "leftArm": {
+      "pitch": -0.64784193,
+      "yaw": 0.3993547,
+      "roll": 0.070996284,
+      "ampPitch": 0.02,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "head": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "ampPitch": 0.0,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "body": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "ampPitch": 0.0,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "keyframes": []
+  },
+  "peeing": {
+    "name": "peeing",
+    "speed": 0.8,
+    "mirrorLeftArm": true,
+    "enabled": true,
+    "rightArm": {
+      "pitch": -0.6,
+      "yaw": -0.3,
+      "roll": -0.31948376,
+      "ampPitch": 0.01,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "leftArm": {
+      "pitch": -0.6,
+      "yaw": 0.3,
+      "roll": 0.31948376,
+      "ampPitch": 0.01,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "head": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "ampPitch": 0.0,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "body": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "ampPitch": 0.0,
+      "ampYaw": 0.0,
+      "ampRoll": 0.0
+    },
+    "keyframes": []
+  }
+}

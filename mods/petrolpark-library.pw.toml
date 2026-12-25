@@ -1,0 +1,13 @@
+name = "Petrolpark Library"
+filename = "petrolpark-1.21.1-1.5.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a8f014e70d6eddae7fbd68c0caf27278dc4117eb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9259866
+project-id = 1093595

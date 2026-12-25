@@ -1,0 +1,13 @@
+name = "Sophisticated Backpack/Storage Emerald Upgrade"
+filename = "sophisticated_emerald_upgrade-1.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2a89287e2355d91d9038391590f9547f5e5f333d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9530112
+project-id = 1195981

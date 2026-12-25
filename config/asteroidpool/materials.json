@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "blocks": [
+    { "block": "minecraft:stone", "percent": 75.0 },
+    { "block": "minecraft:deepslate", "percent": 10.0 },
+    { "block": "minecraft:gravel", "percent": 5.0 },
+    { "block": "minecraft:coal_ore", "percent": 3.0 },
+    { "block": "minecraft:iron_ore", "percent": 5.0 },
+    { "block": "minecraft:copper_ore", "percent": 1.0 },
+    { "block": "minecraft:gold_ore", "percent": 0.5 },
+    { "block": "rocketnautics:titanium_ore", "percent": 0.5 }
+  ]
+}

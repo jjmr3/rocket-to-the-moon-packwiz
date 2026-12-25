@@ -1,0 +1,63 @@
+[xray_settings]
+	#Whether X-Ray is currently enabled
+	xray_enabled = false
+	#Whether to show water when X-Ray is enabled
+	show_water = true
+	#Whether to show lava when X-Ray is enabled
+	show_lava = true
+	#Whether to render non-X-Ray blocks as transparent glass instead of hiding them completely
+	transparency_enabled = false
+	#Whether to merge ESP outlines of adjacent blocks into a single outline around the whole vein
+	combine_veins = false
+	#Whether to show red outline boxes around X-Ray blocks (ores, etc.)
+	show_blocks_esp = true
+	#Whether to show red outline boxes around water
+	show_water_esp = false
+	#Whether to show red outline boxes around lava
+	show_lava_esp = false
+	#Whether to enable fullbright (max gamma) when X-Ray is active
+	fullbright = true
+	#Legacy X-Ray render distance (unused, kept for compatibility)
+	# Default: 100
+	# Range: 10 ~ 150
+	render_distance = 100
+	#X-Ray blocks render distance (10-150)
+	# Default: 100
+	# Range: 10 ~ 150
+	blocks_distance = 100
+	#X-Ray water render distance (10-150)
+	# Default: 50
+	# Range: 10 ~ 150
+	water_distance = 50
+	#X-Ray lava render distance (10-150)
+	# Default: 50
+	# Range: 10 ~ 150
+	lava_distance = 50
+	#X position of the HUD overlay
+	# Default: 10
+	# Range: 0 ~ 10000
+	hud_x = 10
+	#Y position of the HUD overlay
+	# Default: 10
+	# Range: 0 ~ 10000
+	hud_y = 10
+	#Whether the HUD overlay is visible
+	hud_visible = false
+	#Whether to show Jade-like info HUD when looking at blocks
+	block_info_hud_enabled = false
+	#Whether to show Jade-like info HUD when looking at entities/mobs
+	entity_info_hud_enabled = false
+	#Whether middle-click sorts inventory (in player inventory: sorts all except hotbar, in chest: combines and sorts by name)
+	inventory_sort_enabled = false
+	#Whether shift+click-drag moves multiple items from chest to inventory
+	shift_drag_enabled = true
+	#Whether to show the MadXRay button on the main menu screen
+	main_menu_button_visible = true
+	#Whether the hold-to-zoom utility is enabled
+	zoom_enabled = false
+	#GLFW key code for hold-to-zoom (default 90 = Z)
+	# Default: 90
+	# Range: -1 ~ 400
+	zoom_key = 90
+	#List of blocks to show with X-Ray (format: modid:blockname, or a wildcard like *coal* / modname:*)
+	xray_blocks = ["minecraft:coal_ore", "minecraft:deepslate_coal_ore", "minecraft:iron_ore", "minecraft:deepslate_iron_ore", "minecraft:copper_ore", "minecraft:deepslate_copper_ore", "minecraft:gold_ore", "minecraft:deepslate_gold_ore", "minecraft:redstone_ore", "minecraft:deepslate_redstone_ore", "minecraft:lapis_ore", "minecraft:deepslate_lapis_ore", "minecraft:diamond_ore", "minecraft:deepslate_diamond_ore", "minecraft:emerald_ore", "minecraft:deepslate_emerald_ore", "minecraft:nether_gold_ore", "minecraft:nether_quartz_ore", "minecraft:ancient_debris", "minecraft:chest"]

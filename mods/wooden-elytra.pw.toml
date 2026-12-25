@@ -1,0 +1,13 @@
+name = "Wooden Elytra"
+filename = "wooden_elytra-2.0.2+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "93f902af52daa623a3417b0fd189eaf35b807c78"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9287904
+project-id = 681390

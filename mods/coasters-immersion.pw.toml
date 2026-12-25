@@ -1,0 +1,13 @@
+name = "Coasters: Immersion"
+filename = "coasters-immersion-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e01503ded31c65628c2a72e704113c4ad9f69f0d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9542588
+project-id = 1672383

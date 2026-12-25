@@ -1,0 +1,13 @@
+name = "Madxray hacks"
+filename = "MadXray-1.0.14-NeoForge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e66a6dc10705530fda49e8ba0b8d6e9c68c92229"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9330627
+project-id = 1417962

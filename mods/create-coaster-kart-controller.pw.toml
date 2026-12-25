@@ -1,0 +1,13 @@
+name = "Create : Coaster Kart controller"
+filename = "CreateCoasterKartController_1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7e6cd847dc62ed639d0a942ea1a695132ecba2e4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9528884
+project-id = 1794338

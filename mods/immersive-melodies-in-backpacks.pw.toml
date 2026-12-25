@@ -1,0 +1,13 @@
+name = "Immersive Melodies in Backpacks"
+filename = "bpmelodies-neoforge-1.21.1-1.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3bb7062fa81c70b5d96f7e73492a9b8fcc2fc158"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9947233
+project-id = 1550169

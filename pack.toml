@@ -1,0 +1,13 @@
+name = "Rocket to the moon"
+author = "Jonno Rayner"
+version = "1.3.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "84438fe2246b3bd2ee41b6d60946faee7be47e198c4730af9e4527773cda83a8"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
