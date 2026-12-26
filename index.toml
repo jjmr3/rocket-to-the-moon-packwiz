@@ -2520,7 +2520,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-melodies.pw.toml"
-hash = "028e3e4108f61a7998879d0fdf083e5d8c89fd8bf4bb00a1a6ca151cc85b774a"
+hash = "fdb58f3d66b48e61848a07595016990c8c4318340c1fa2bb44d0d68981f20d4d"
 metafile = true
 
 [[files]]
@@ -2565,7 +2565,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "d59efc266bf1949c2834fd05448ff6ca06f602f15633d5aea03390173157ac5b"
+hash = "da80b93fd39a2c54c64360e4966e0029854356f29d85052f128db0496e1c31fa"
 metafile = true
 
 [[files]]
@@ -2609,8 +2609,13 @@ hash = "5564e88df5e56d9cf75f3006852ef53fd12909ce00917c5d085cd65a962b4238"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "5ebab29291cceed078968be93ba7989361549603eb786399c5670d00febc0fd5"
+metafile = true
+
+[[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "eea7ac7c59fc96a2b681e058969fda36694384cdcf4cd7f14226505f5bcb872a"
+hash = "9df145eb4d59032b754eb0f3441261316ccdf718de56ad89029bf36b6f48a8c8"
 metafile = true
 
 [[files]]
