@@ -2416,8 +2416,8 @@ hash = "fad24a48bab8f5beed982d2bf2c130ac78abac741f8fa25e7eed618bab5f9398"
 metafile = true
 
 [[files]]
-file = "mods/essential-mod.pw.toml"
-hash = "dc36b2d698b3b03d0d8473903b7a41be1ae4c7437086e21851eb106984363539"
+file = "mods/essential.pw.toml"
+hash = "8425144cb59f921e652d2d23bc23f72eb173fef085d439a10bf39b4134cf9cde"
 metafile = true
 
 [[files]]
