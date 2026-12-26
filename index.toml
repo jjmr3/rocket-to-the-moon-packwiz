@@ -2061,9 +2061,8 @@ file = "global_packs/required_data/Rocket to the mooooon compat datapack/pack.pn
 hash = "7c003a38dc21fab662e729c59c64718ce4bde9ef4048af5c3cfe7bf9a1c0a658"
 
 [[files]]
-file = "mods/aeronautics-replay.pw.toml"
-hash = "3747a640703b63b6e5d35518d3a78495847334193577bd1e5fcc42daaa3d1318"
-metafile = true
+file = "mods/Hilt-1.21.1-1.14.jar"
+hash = "9250b06f442885807c14b1173350a6eb5984c6279748a2d343b44dd229e84e36"
 
 [[files]]
 file = "mods/aeronautics-simulated-copycats.pw.toml"
@@ -2503,11 +2502,6 @@ metafile = true
 [[files]]
 file = "mods/halfdoors-0.1.0.jar"
 hash = "9657edae32dff28c3bd102ab63560f486397c4808de7c536be36704ba4538dd2"
-
-[[files]]
-file = "mods/hilt.pw.toml"
-hash = "233c8309947a6758a4076e93c3fe61267d8c92cd4c111edba140491bc5bd937a"
-metafile = true
 
 [[files]]
 file = "mods/hypertubes.pw.toml"
