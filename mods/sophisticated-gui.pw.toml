@@ -1,0 +1,13 @@
+name = "Sophisticated GUI"
+filename = "sophisticatedgui-1.21.1-2026.8.1-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VFbFdqtt/versions/4KDKN4xw/sophisticatedgui-1.21.1-2026.8.1-NeoForge.jar"
+hash-format = "sha512"
+hash = "0d71e6bd83263e055cb09beb0e57636abf00ce8c90a483822dea39ec7757d3d9059e5bc07fca819570c16fd4d945f451ae95e8e687da52fa5a6b25682100a136"
+
+[update]
+[update.modrinth]
+mod-id = "VFbFdqtt"
+version = "4KDKN4xw"

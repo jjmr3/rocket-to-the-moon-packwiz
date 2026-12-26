@@ -1,0 +1,13 @@
+name = "MCA x Immersive Melodies"
+filename = "mca-n-immersive-melodies-compat-1.0.0-beta2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FJKzgL2L/versions/UDdcMxCz/mca-n-immersive-melodies-compat-1.0.0-beta2.jar"
+hash-format = "sha512"
+hash = "02e0fa4ac9d8e581fd43ca579d2c71e94ce196fd5d36972004c0b48b85b30a2df579ad020110ec0c793354d69350741210b28dbe1d08293372fe9eba9b6c7c88"
+
+[update]
+[update.modrinth]
+mod-id = "FJKzgL2L"
+version = "UDdcMxCz"

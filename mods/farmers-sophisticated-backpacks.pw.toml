@@ -1,0 +1,13 @@
+name = "Farmer's Sophisticated Backpacks"
+filename = "farmersbp-2.0.0-beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d151fa7d88ee366f93b10f8d9f314cd6f714b29d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9170082
+project-id = 1712728

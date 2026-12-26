@@ -1,13 +1,13 @@
-name = "MCA Reborn [Fabric/Forge]"
-filename = "mca-neoforge-7.7.36-beta.3+1.21.1.jar"
+name = "MCA Reborn"
+filename = "mca-neoforge-7.8.6+1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "837241e4da732733c307b7385e14d9ec8e93182f"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/1W98a849/versions/FBfVzW8R/mca-neoforge-7.8.6%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "bdeda057b0ee26e1ef4e5a8da2825af416775f78b8c739ea7f780ccb71aba5407aeafb671a7c97484c6c8206b2dcd00e36fec1862ce9caf370a55fd910268f3f"
 
 [update]
-[update.curseforge]
-file-id = 8658484
-project-id = 535291
+[update.modrinth]
+mod-id = "1W98a849"
+version = "FBfVzW8R"

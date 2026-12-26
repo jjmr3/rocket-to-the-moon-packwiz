@@ -1,0 +1,13 @@
+name = "PAPA: Portable Aeronautics Physics Assembler"
+filename = "portable_physics_assembler-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/F8Ajb72C/versions/v7qO3uJH/portable_physics_assembler-1.0.0.jar"
+hash-format = "sha512"
+hash = "776ce008618e622bb4c86ae5bbcede4699efc9480a72f259ff2bd5e4acdb1e2cb1931ca3171e652f678306224d12eaf6cfa586282849573ab291df26432e1f0e"
+
+[update]
+[update.modrinth]
+mod-id = "F8Ajb72C"
+version = "v7qO3uJH"

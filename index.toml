@@ -2156,6 +2156,11 @@ hash = "40fc9e871f9d9b2d327ca708a4881b682ca5fa1b9cfea53e2f67478b64783609"
 metafile = true
 
 [[files]]
+file = "mods/cosmonautics-deep-air.pw.toml"
+hash = "ee0fdf638745dfff92320b76eceef0ada67b2ac1a270dcbb70bc1b309a999d5c"
+metafile = true
+
+[[files]]
 file = "mods/cosmonautics-low-earth-objects.pw.toml"
 hash = "1dda27288c92fa081bef1859f04ace8c88c1b0ee2d490a64ef5e95a4bf1f4f7a"
 metafile = true
@@ -2166,12 +2171,13 @@ hash = "f5dc79f5b9dd25fbe1d7a6f3942b2a9e35b4a9f6e9adda8a9f95aabcdef0962f"
 metafile = true
 
 [[files]]
-file = "mods/cosmonauticsdeepair-1.0.2.jar"
-hash = "364ed0abe3124f65e52463727690a140aefc6519791d32072b4c6d70c3ee66fb"
-
-[[files]]
 file = "mods/create-aero-radars.pw.toml"
 hash = "97283f14352e610f997bcd3dc59e0c7eb59c86e4cca78a20909fd7809a970d02"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
+hash = "91d17917935da0bbba17e1fc0a96ed4edc2fe352bb05cfe2a1d2e5636a7e5f7a"
 metafile = true
 
 [[files]]
@@ -2191,7 +2197,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
-hash = "efc9a3f8d4d0098687667f5ce7be29262202bcba23b0cec29811dcac1b0799fc"
+hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
+metafile = true
+
+[[files]]
+file = "mods/create-backpack-upgrades.pw.toml"
+hash = "576b0fe42b0896a69ace00599ecb673ab7bddc553f6ef9e10e0fe41ef40305ba"
 metafile = true
 
 [[files]]
@@ -2220,6 +2231,11 @@ hash = "792656064c1a91d6d5ec6add1e707c3c99b20668be099e836d6adff4703f43ae"
 metafile = true
 
 [[files]]
+file = "mods/create-connected.pw.toml"
+hash = "2bea059b57066969f446e31815ba7f47af26aa167e043f0c6f0188b128a166f2"
+metafile = true
+
+[[files]]
 file = "mods/create-cosmonautics-expansion.pw.toml"
 hash = "72533dad6243d272ffd534246cf8221e77cc36b805a5608eba83ee1cb682c5ec"
 metafile = true
@@ -2241,7 +2257,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deep-seas.pw.toml"
-hash = "e64dfee39791ca0193760cc862a58a1d563317788d6e556e8c2c76fa1dcb3aae"
+hash = "2e66c6b8dfb44b6e011076265ffa7bbb334da429ab889af7e0e0e8558108b129"
 metafile = true
 
 [[files]]
@@ -2336,21 +2352,13 @@ metafile = true
 
 [[files]]
 file = "mods/create.pw.toml"
-hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
+hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
-
-[[files]]
-file = "mods/create_connected-1.3.3-mc1.21.1.jar"
-hash = "0c5eb9ffb5c8d71e6e2a39023feb85c51adfb10d38949bc47c4abbd53b351a4f"
 
 [[files]]
 file = "mods/createaddition.pw.toml"
 hash = "8913bb244d45ff085d444bd9c0ea236ffb3414a608554766140a208ac973a5a6"
 metafile = true
-
-[[files]]
-file = "mods/createbackpackupgrades-1.0.0.jar"
-hash = "af613d5d9ae4dec42560d44de9a77f0e365a6f1f454111fd56cfc569f973b603"
 
 [[files]]
 file = "mods/ctnb.pw.toml"
@@ -2371,10 +2379,6 @@ metafile = true
 file = "mods/curtain.pw.toml"
 hash = "f36780dabd728b0330db69f4178b51cc488f061f7241056a02dbd2f4406bedcf"
 metafile = true
-
-[[files]]
-file = "mods/customdiscs-1.2.0.jar"
-hash = "8d09a2a141d6a238e210df5ce556abdd6159cf0615bafd622df650ed487e82da"
 
 [[files]]
 file = "mods/delight-lib.pw.toml"
@@ -2407,8 +2411,9 @@ hash = "8491436f99726aff4cd90644496679665f910b51822d9aac38401d0c70dfc61a"
 metafile = true
 
 [[files]]
-file = "mods/emiffect-neoforge-2.1.6+mc1.21.1.jar"
-hash = "38fd4cb9ae7eee090f352c92b09dc54eb873363523d11b2354157d3214546816"
+file = "mods/emiffect-status-effects-emi-plugin.pw.toml"
+hash = "08b5fe6bbf5980820af8addc37e5ee41e48756400d86f9f554222f27b3ccecb5"
+metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
@@ -2428,6 +2433,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
+metafile = true
+
+[[files]]
+file = "mods/farmers-sophisticated-backpacks.pw.toml"
+hash = "71a0668a57aa8ddb773e2b73b448fc054d96f0a9be429978ad94220dfc9b6626"
 metafile = true
 
 [[files]]
@@ -2484,10 +2494,6 @@ metafile = true
 file = "mods/fzzy-config.pw.toml"
 hash = "0431771ba664f762587b1d876b0cd0ef4ca0751aed1a5604dfb5f4190f29d409"
 metafile = true
-
-[[files]]
-file = "mods/gadgets-and-gizmos-bundled-2.0.4.jar"
-hash = "bb0ac301dee93b2b44fe047ef251fada30241f4a12f25f662f357eb87e1ae047"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
@@ -2574,8 +2580,9 @@ hash = "d59efc266bf1949c2834fd05448ff6ca06f602f15633d5aea03390173157ac5b"
 metafile = true
 
 [[files]]
-file = "mods/kotlinforforge-5.12.0-all.jar"
-hash = "2785a4dd6de5c6c56065fd8eb789c82771bd2ee773c30794c23160a3b2c39139"
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "562bc572ab8ffd96ed9b7b354aed4284cd99f8e2ca96d4cf905e9d7349a0f72e"
+metafile = true
 
 [[files]]
 file = "mods/lamb-lanterns.pw.toml"
@@ -2613,12 +2620,14 @@ hash = "00f8452607a50c484f814ad027bc460a27c0d71f86a834d12aef2d715d36663c"
 metafile = true
 
 [[files]]
-file = "mods/mca-n-immersive-melodies-compat-1.0.0-beta2.jar"
-hash = "0872f99535473ff04e82777c4ae1ef2daf0150ad5856164991c25dc08b8b7d5e"
+file = "mods/mca-quests.pw.toml"
+hash = "cae458542a0c66e37e0252a4907937693a9dd0ed188f867ed1039849a6365fa1"
+metafile = true
 
 [[files]]
-file = "mods/mcaquests-1.7.1.jar"
-hash = "99e9454866c0ba97aab6b0ae081750a6d679dce87f715bd9fd278d01c10000ea"
+file = "mods/mca-x-immersive-melodies.pw.toml"
+hash = "be50868f4981c0f5ec0265ab44aae47a883db0b296e659f10534bbd082812a65"
+metafile = true
 
 [[files]]
 file = "mods/mech-trowel.pw.toml"
@@ -2632,7 +2641,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "9df145eb4d59032b754eb0f3441261316ccdf718de56ad89029bf36b6f48a8c8"
+hash = "eea7ac7c59fc96a2b681e058969fda36694384cdcf4cd7f14226505f5bcb872a"
 metafile = true
 
 [[files]]
@@ -2686,6 +2695,11 @@ hash = "e1dc3f4c7cb2d6c76d84a4c0a86d2ef15a7c79ecf5c298cdcb6dc27bb5da98cd"
 metafile = true
 
 [[files]]
+file = "mods/papa-portable-aeronautics-physics-assembler.pw.toml"
+hash = "2d42ad901da1d0779d1f87b22a82e095f790a887dc639391bb0d74b907dd1659"
+metafile = true
+
+[[files]]
 file = "mods/pehkui.pw.toml"
 hash = "b850686e2fcbc612e5d5436be35ac9c48f33b37ae92aa7f268cf409076323be0"
 metafile = true
@@ -2716,10 +2730,6 @@ hash = "2e2af1cc71b69b26ae87bcb78d75fb0186d690ee1b85d8d4586eec112aa51b66"
 metafile = true
 
 [[files]]
-file = "mods/portable_physics_assembler-1.0.0.jar"
-hash = "12c85437aa64f5ae1c1a196c09d5ab9c97d9b10245cb29ca42163ffbd06b5b5d"
-
-[[files]]
 file = "mods/power-grid.pw.toml"
 hash = "acddd9bca673bbf549ad07ae4ab47617ac1dcb7a5235acab74c5ab4e53e96293"
 metafile = true
@@ -2733,10 +2743,6 @@ metafile = true
 file = "mods/reliable-recipes.pw.toml"
 hash = "cb2ac6586051f8a3c3d144a5d4d0a9bef7ccec81ae8ba44326b0979682a3d65f"
 metafile = true
-
-[[files]]
-file = "mods/replaymod-1.21-neoforge-2.6.27.jar"
-hash = "7cf623a54e6819e7bb60221ae43ec33d8f9dea435cc32dbdd41e8f05f9b1a96f"
 
 [[files]]
 file = "mods/ritchies-projectile-library.pw.toml"
@@ -2784,6 +2790,21 @@ hash = "6876c183b8154953471a24e47efc66b02fa88e9bf88b5ce910093d72d817fd45"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "db09b78d9159698100a35ab1f3f512cb9954f1bc1b387eea429ccbbf168a96e0"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "fef117077d5d4b9a907f3960773bd1129822d2f2fca1b3dfe63c3ca19670bd48"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-gui.pw.toml"
+hash = "bf7086363fa1f6d17fa0798876ecc3ca5e7ba1ac1ab4569b0e9b47e3ebb5b728"
+metafile = true
+
+[[files]]
 file = "mods/sophisticated-jei-index.pw.toml"
 hash = "3de5e5055cb696d3c7557a1811d6000a568409a431808757156e27c287b38f63"
 metafile = true
@@ -2794,28 +2815,14 @@ hash = "f292b0e4e17ac95d536c419969ddd71aceeb05e5a3bfe8b72fcb37b7435c1609"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
-hash = "3d5d0bc3912b3a340431fbee6540152a73f78d17c5e32b3f2e717e3a0d743988"
+file = "mods/sophisticated-storage-create-integration.pw.toml"
+hash = "37cd64ed445dd700ac7c4e3fcbec40d82f7056fb5b01a4c42f8cb342d97c6fbb"
+metafile = true
 
 [[files]]
-file = "mods/sophisticatedcore-1.21.1-1.5.52.2544.jar"
-hash = "08522c1ace45b8adaa87dabb0b7b98e921a213913d2ed689224bbf3cbcd2010f"
-
-[[files]]
-file = "mods/sophisticateddiscs-2.0.0.jar"
-hash = "358fcad9b81c964845daedd346416259b5f8b153a1df0d2439449d754539a6a3"
-
-[[files]]
-file = "mods/sophisticatedgui-1.21.1-2026.8.1-NeoForge.jar"
-hash = "53396f5377b9c14ef609311cd507612f2cf43290a784c1a797332662e0aab814"
-
-[[files]]
-file = "mods/sophisticatedstorage-1.21.1-1.6.31.2284.jar"
-hash = "5ceecedec6ba1c5f4890f3a24a84b883d1a47b08ea73cd63051948113a3f24ec"
-
-[[files]]
-file = "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar"
-hash = "3619962dd70f10c60c678db7f083ffb084312cc38978a2c7c2e76d43921e7221"
+file = "mods/sophisticated-storage.pw.toml"
+hash = "a2734c547e9fe862fde7e2e137163db9544735644b80a67b48c11a409e49ecb0"
+metafile = true
 
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
