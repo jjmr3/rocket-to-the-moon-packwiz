@@ -2106,6 +2106,11 @@ hash = "9aee12cd43dcf471f23d1dc7da556fbaadf3831fe6f699925a9d79915376b6a9"
 metafile = true
 
 [[files]]
+file = "mods/capitals-a-monarchy-mod-for-mca-reborn.pw.toml"
+hash = "cd64f85abb8a0fd8eb1632721887d3cf4931c325082088f38a563dc66cd722f2"
+metafile = true
+
+[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "98250d952145b18c452883997e7e675d445bfce33e9afb35bf372040c429a179"
 metafile = true
@@ -2261,18 +2266,8 @@ hash = "2e66c6b8dfb44b6e011076265ffa7bbb334da429ab889af7e0e0e8558108b129"
 metafile = true
 
 [[files]]
-file = "mods/create-design-n-decor-aeronautics-compat.pw.toml"
-hash = "17e282e08b3880c23f1baf8ef6467558312497999522c41aee5bf41aec30b15c"
-metafile = true
-
-[[files]]
 file = "mods/create-design-n-decor.pw.toml"
-hash = "1c4ef917261df03afd366b0c34307ee0fa06374b52b8e88378ce7205ab58d4e1"
-metafile = true
-
-[[files]]
-file = "mods/create-designed-decor.pw.toml"
-hash = "43aa27e30cea66d480265443eabd7c1b6f2cc6cf3b129fe03731455faf4a388e"
+hash = "e05bc0c3ee97da0dfcf9dabd3c3eaee0e90819091ead3f500ddc3b1caf77fe54"
 metafile = true
 
 [[files]]
@@ -2281,8 +2276,8 @@ hash = "962de0c35fb8d298b70ce4026fb149c5cf0204487bc1ed22d905dde1dbebd70c"
 metafile = true
 
 [[files]]
-file = "mods/create-dreams-desires.pw.toml"
-hash = "21c83a2a79ec084cf15634b178ad86c078e21a08ac1183d4ae2c09200a06e031"
+file = "mods/create-dreams-and-desires.pw.toml"
+hash = "c308b557b01b6e6cc25ee8d6a1a7c78bca2b71be3ae645e40d10cf25259fabcd"
 metafile = true
 
 [[files]]
@@ -2417,7 +2412,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "fad24a48bab8f5beed982d2bf2c130ac78abac741f8fa25e7eed618bab5f9398"
+hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
@@ -2610,26 +2605,6 @@ hash = "f7090b1818f881e9c8cd8c1c56faedf9bc696cce201883a113a668358c03c15a"
 metafile = true
 
 [[files]]
-file = "mods/mca-capitals.pw.toml"
-hash = "489010fff8d2989d4d9089ee076116f62cf5c0f4565fb63afcfd30e5aa9da89f"
-metafile = true
-
-[[files]]
-file = "mods/mca-conversations.pw.toml"
-hash = "00f8452607a50c484f814ad027bc460a27c0d71f86a834d12aef2d715d36663c"
-metafile = true
-
-[[files]]
-file = "mods/mca-quests.pw.toml"
-hash = "cae458542a0c66e37e0252a4907937693a9dd0ed188f867ed1039849a6365fa1"
-metafile = true
-
-[[files]]
-file = "mods/mca-x-immersive-melodies.pw.toml"
-hash = "be50868f4981c0f5ec0265ab44aae47a883db0b296e659f10534bbd082812a65"
-metafile = true
-
-[[files]]
 file = "mods/mech-trowel.pw.toml"
 hash = "ba39e13284359304e6482e3f6722803a1f3e4909bbccc950c569a01838fea7ab"
 metafile = true
@@ -2681,7 +2656,7 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "15a416bd94c832989f0341b93fc88fb3947285c954c767c4c4f9952e33659ccb"
+hash = "bd9f244c4ae7f088bc66811cbacfeb8e9d75eeaf1b61e2b0f696a11d49936b85"
 metafile = true
 
 [[files]]
@@ -2705,13 +2680,13 @@ hash = "b850686e2fcbc612e5d5436be35ac9c48f33b37ae92aa7f268cf409076323be0"
 metafile = true
 
 [[files]]
-file = "mods/petrolpark-library.pw.toml"
-hash = "67c2647285a8f3b8fcd509962ab934c93c64cba3d3c40df8d98a967d4a0089f7"
+file = "mods/petrolpark.pw.toml"
+hash = "810cdae131108d4365b10fa5cbbbc8c10486dcda28a7e0f9d1ac0441b118f7c4"
 metafile = true
 
 [[files]]
 file = "mods/petrols-parts.pw.toml"
-hash = "1edabe4c1263bf011a52b47bafe9ff768ba6dd3cf9254f3b31365992e05a3715"
+hash = "97ecac620b7fec18787204383a14f41605f526bb6847e166bfc8439febc49e15"
 metafile = true
 
 [[files]]
