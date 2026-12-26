@@ -1,13 +1,13 @@
 name = "Cosmonautics: Warp Drive"
-filename = "cosmowarp-1.1.0.jar"
+filename = "cosmowarp-1.2.1-beta.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "30e5660250f1315bacd48781c05faffedc296c3d"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/hS575ieU/versions/ZvosD2qK/cosmowarp-1.2.1-beta.1.jar"
+hash-format = "sha512"
+hash = "728d1eb7f0f03f5419bc171b8836e55468ceca7628daaf535b9b5b6c36b2bb988fda471bca22e23d61246c27b42931eb317396ab006e3b2105290a32cd68ab2a"
 
 [update]
-[update.curseforge]
-file-id = 8850481
-project-id = 1644245
+[update.modrinth]
+mod-id = "hS575ieU"
+version = "ZvosD2qK"
