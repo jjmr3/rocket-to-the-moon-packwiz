@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "03f694936a27a0f808a25031827041b9ec144455a39e4dff431005470f7e42aa"
+hash = "03e6d95952f233cdff84b39f74ee48c7dd2e0b3a6e76f83011dad97e192c1118"
 
 [[files]]
 file = "config/Butchery.toml"
@@ -2207,11 +2207,6 @@ metafile = true
 [[files]]
 file = "mods/create-backpack-upgrades.pw.toml"
 hash = "576b0fe42b0896a69ace00599ecb673ab7bddc553f6ef9e10e0fe41ef40305ba"
-metafile = true
-
-[[files]]
-file = "mods/create-better-fps.pw.toml"
-hash = "ec24850fc5b483889ac43bca926720fe80d8779aa69ec8db5e70c5a6bc57909f"
 metafile = true
 
 [[files]]
