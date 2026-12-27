@@ -1,3 +1,3 @@
-# Rocket to the moon Packwiz files
+# Rocket to the moon
 
-[pack.toml](https://jjmr3.github.io/rocket-to-the-moon-packwiz/pack.toml)
+-Djava.awt.headless=true needs to be included in the java arguments on mac. Will crash and burn without it.
