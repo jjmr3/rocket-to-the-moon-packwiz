@@ -2843,6 +2843,11 @@ hash = "b1908d3251d722ec5c18f2483b8c56743d7cae91f644caa6d82e1b3b5b64f604"
 metafile = true
 
 [[files]]
+file = "mods/veil.pw.toml"
+hash = "1262c6bc4b746a395c40feb9148c865dd4e64d7cab9ed6e1f6bda876a811fa91"
+metafile = true
+
+[[files]]
 file = "mods/vivecraft.pw.toml"
 hash = "f790e572eb4d7f8853c05e3dbe3a1c95683764f79705f454473886876a45a172"
 metafile = true
