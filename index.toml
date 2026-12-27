@@ -2844,7 +2844,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil.pw.toml"
-hash = "a44ec2ecc534adca8626d78d1c959a61951a3a38b92927e1788a8a541c280b74"
+hash = "1d05a0bc58ce0df0f4ae530586177dd852cfbfa0e27ed07a8d91009cec22706a"
 metafile = true
 
 [[files]]
