@@ -2598,6 +2598,16 @@ hash = "f7090b1818f881e9c8cd8c1c56faedf9bc696cce201883a113a668358c03c15a"
 metafile = true
 
 [[files]]
+file = "mods/mca-conversations.pw.toml"
+hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
+metafile = true
+
+[[files]]
+file = "mods/mca-quests.pw.toml"
+hash = "cae458542a0c66e37e0252a4907937693a9dd0ed188f867ed1039849a6365fa1"
+metafile = true
+
+[[files]]
 file = "mods/mech-trowel.pw.toml"
 hash = "ba39e13284359304e6482e3f6722803a1f3e4909bbccc950c569a01838fea7ab"
 metafile = true
@@ -2614,7 +2624,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "9df145eb4d59032b754eb0f3441261316ccdf718de56ad89029bf36b6f48a8c8"
+hash = "eea7ac7c59fc96a2b681e058969fda36694384cdcf4cd7f14226505f5bcb872a"
 metafile = true
 
 [[files]]
