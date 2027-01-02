@@ -1,0 +1,13 @@
+name = "Better Forge Chat Reborn (LuckPerms)"
+filename = "bfcrmod-1.21.1-5.0.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "bacafa104109b727a0900f71b08d9f0daa6e96bc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9125047
+project-id = 1152077

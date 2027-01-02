@@ -1,6 +1,6 @@
 name = "Veil"
 filename = "veil-neoforge-1.21.1-4.6.1.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/3KUWeVhG/versions/3EpovVRv/veil-neoforge-1.21.1-4.6.1.jar"

@@ -1,6 +1,6 @@
 name = "Madxray hacks"
 filename = "MadXray-1.0.14-NeoForge-1.21.1.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

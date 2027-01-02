@@ -1,0 +1,13 @@
+name = "PPE Essentials"
+filename = "ppe_essentials-neoforge-1.21.1-2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NB24iBsK/versions/TPO8ryE4/ppe_essentials-neoforge-1.21.1-2.0.jar"
+hash-format = "sha512"
+hash = "3a9e04ef5715bf44fd2e0783a54ffedb7e405106e9437b575be5c6cf1788a2f40d873fe246b100eab734006fe423b2ae9515236c91032d984042c0e4924a962c"
+
+[update]
+[update.modrinth]
+mod-id = "NB24iBsK"
+version = "TPO8ryE4"
