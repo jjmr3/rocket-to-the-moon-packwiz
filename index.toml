@@ -2833,28 +2833,8 @@ hash = "c2d8bd7f51d94396d6d2d4d88e022d4019d0c904b87deb707f7fbe674a93872f"
 metafile = true
 
 [[files]]
-file = "mods/tacz-aeronautics-compat.pw.toml"
-hash = "56f8281643a4471c6e6bd5bd8d5b8b6d2984f8569f44344ce8a2bf00c97461f9"
-metafile = true
-
-[[files]]
-file = "mods/tacz-tactical-breaching.pw.toml"
-hash = "476face060ea425811f28a7a9e8db8ecf8ed56b47277ee76c26c1e9bf6c85af9"
-metafile = true
-
-[[files]]
-file = "mods/tacz-x-gunslightsaddon-addon.pw.toml"
-hash = "e61f96962432687b234d35e6005cd94f6feaf7f78623fc8a696bb7daa6b553fc"
-metafile = true
-
-[[files]]
 file = "mods/tfmg-community-edition.pw.toml"
 hash = "bbbc01c1738448c25664f5f6306ae0a4e90ab484d09c1666053e5378f480fddd"
-metafile = true
-
-[[files]]
-file = "mods/timeless-and-classics-zero.pw.toml"
-hash = "ffef989771989c1bbb96b20c26f32d2a388ed16269a8cec984c09151fe1e8229"
 metafile = true
 
 [[files]]
