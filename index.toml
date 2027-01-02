@@ -2380,11 +2380,6 @@ hash = "287c5ca19d7bed38447aeb8c7c9e7a7940158879a48961b2a4a0f62ad6c7a624"
 metafile = true
 
 [[files]]
-file = "mods/curios-for-ammo-box.pw.toml"
-hash = "7706f5b7afb9bda4af2a847ec450f4da82b30547e1bf8f5aadd352a105d1db85"
-metafile = true
-
-[[files]]
 file = "mods/curios.pw.toml"
 hash = "6b6683fd8ec53d10d4fbef3b3d53922a1aaa8ef4d2e4b52bb819dc451f5d6b3d"
 metafile = true
